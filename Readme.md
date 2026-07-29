@@ -15,10 +15,10 @@ BaiK, `google-genai` SDK və `gemini-3.5-flash` modeli əsasında hazırlanmış
 ## Quraşdırma və Çalışdırma Təlimatı
 
 ### 1. Repository-ni klonlayın və ya yükləyin:
-bash
+```bash
 git clone <repository-linkiniz>
 cd baik-customer-support
-
+```
 2-ci Həftə: B2B RAG Pipeline və FAISS Vektor Bazası
 Bu həftə ərzində layihə çərçivəsində B2B standartlarına uyğun, tam işlək RAG (Retrieval-Augmented Generation) sistemi sıfırdan qurulmuş və aşağıdakı 6 əsas tapşırıq icra olunmuşdur:
 
