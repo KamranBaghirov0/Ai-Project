@@ -18,3 +18,12 @@ BaiK, `google-genai` SDK və `gemini-3.5-flash` modeli əsasında hazırlanmış
 ```bash
 git clone <repository-linkiniz>
 cd baik-customer-support
+
+## 2-ci Həftə: RAG Sistemi və Vektor Bazası (FAISS)
+
+Bu həftə layihəyə PDF sənədlərini oxuyub analiz edə bilən RAG (Retrieval-Augmented Generation) arxitekturası əlavə edildi. B2B məhsul standartlarına uyğun olaraq aşağıdakı yeniliklər tətbiq olunub:
+
+- **Sənədlərin emalı (Chunking):** `PyPDFLoader` və `RecursiveCharacterTextSplitter` istifadə edilərək sənədlər kiçik mətn parçalarına bölündü.
+- **Vektorlaşdırma:** HuggingFace `all-MiniLM-L6-v2` modeli vasitəsilə mətnlər vektorlara çevrildi və `FAISS` lokal bazasında (`faiss_index`) saxlanıldı.
+- **Müasir Model İnteqrasiyası:** Ən yeni `google-genai` SDK vasitəsilə `gemini-3.5-flash` modelinə keçid edildi.
+- **Hallüsinasiya Nəzarəti:** Sistemə sənəddə olmayan məlumatlar üçün uydurma etməmək (Hallucination) və "Bu barədə məlumatım yoxdur" deyə cavab vermək təlimatı (Prompt Engineering) verildi.
