@@ -15,7 +15,7 @@ BaiK, `google-genai` SDK və `gemini-3.5-flash` modeli əsasında hazırlanmış
 ## Quraşdırma və Çalışdırma Təlimatı
 
 ### 1. Repository-ni klonlayın və ya yükləyin:
-```bash
+bash
 git clone <repository-linkiniz>
 cd baik-customer-support
 
