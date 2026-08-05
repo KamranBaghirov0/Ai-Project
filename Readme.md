@@ -18,6 +18,23 @@ BaiK, `google-genai` SDK və `gemini-3.5-flash` modeli əsasında hazırlanmış
 5. **Prompt Engineering və Hallüsinasiya Nəzarəti:** Sənəddən kənar suallara "Bu barədə məlumatım yoxdur" cavab məhdudiyyəti tətbiq edildi.
 6. **Sistem Testləri və GitHub Arxivləşdirməsi:** Müsbət/mənfi sınaqlar tamamlandı, fayllar və baza main qoluna yükləndi.
 
+## Həftə 3: AI Agent və Tool Calling
+
+**Görülən işlər və Checkpoint-lər:**
+
+*   **1. Tool/Funksiya Tərifləri (15 bal):** 
+    Aydın sxemə malik (ad, təsvir və parametrlər) xüsusi funksiyalar (məs: `calculate_shipping_cost`, `get_weather_forecast`, `search_knowledge_base`) yaradıldı və docstring-lərlə LLM üçün anlaşıqlı formaya salındı.
+*   **2. Düzgün Tool Seçimi (25 bal):** 
+    LLM-in istifadəçi sorğusunun məzmununu analiz edərək ən uyğun aləti seçməsi təmin edildi və müxtəlif mürəkkəblikdə ifadə formaları ilə test olundu.
+*   **3. Tool İcrası və Təbii Dildə Cavab (20 bal):** 
+    Seçilmiş alət arxa planda icra edildi və alınan xam nəticələr (data) LLM-ə geri qaytarılaraq istifadəçiyə səlis, təbii dildə yekun cavab formalaşdırıldı.
+*   **4. Zəncirvari Tool İstifadəsı (20 bal):** 
+    Agentin bir neçə aləti ardıcıl istifadə edə bilməsi (məsələn, əvvəlcə havanı tapıb, sonra başqa funksiya ilə onu fərqli ölçü vahidinə çevirməsi) məntiqi quruldu.
+*   **5. Sonsuz Dövrə Qarşı Qoruma (15 bal):** 
+    Agentin nəzarətsiz şəkildə dayanmadan tool çağırmasının qarşısını almaq üçün sistemə maksimum təkrarlanma (loop) limiti əlavə edildi.
+*   **6. Debug və Loglama (5 bal):** 
+    Agentin düşüncə tərzi (reasoning) və hansı addımda hansı aləti çağırdığını izləmək üçün konsolda aydın loglama sistemi (trace) quruldu.
+
 ---
 
 ## Quraşdırma və Çalışdırma Təlimatı
