@@ -35,6 +35,24 @@ BaiK, `google-genai` SDK və `gemini-3.5-flash` modeli əsasında hazırlanmış
 *   **6. Debug və Loglama (5 bal):** 
     Agentin düşüncə tərzi (reasoning) və hansı addımda hansı aləti çağırdığını izləmək üçün konsolda aydın loglama sistemi (trace) quruldu.
 
+
+    ## Həftə 4: Sistemin Qiymətləndirilməsi (Evaluation) və Optimallaşdırılması
+
+**Görülən işlər və Checkpoint-lər:**
+
+*   **1. Test Dəstinin Yaradılması (15 bal):** 
+    Sistemin həm standart, həm də gözlənilməz hallarda necə davrandığını yoxlamaq üçün normal və kənar (edge) halları əhatə edən 15-20 sual/gözlənilən-cavab cütlüyündən ibarət məlumat bazası (test dəsti) formalaşdırıldı.
+*   **2. Avtomatlaşdırılmış Qiymətləndirmə Skripti (25 bal):** 
+    Nəticələri avtomatik yoxlamaq üçün skript yazıldı. Spesifik cavablar üçün dəqiq uyğunluq (exact match), açıq-uclu cavablar üçün isə süni intellektin özünün yoxlayıcı kimi çıxış etdiyi (LLM-as-judge) skorlama tətbiq olundu.
+*   **3. Metriklərin İzlənməsi (15 bal):** 
+    Sistemin effektivliyini və resurs sərfiyyatını ölçmək üçün testlər zamanı əsas göstəricilər (accuracy/pass-rate, orta cavabvermə müddəti və orta token xərci) izlənildi və hesablandı.
+*   **4. Kök-Səbəb Analizi (Root Cause Analysis) (20 bal):** 
+    Sistemdə baş verən ən azı 3 uğursuzluq halı (məsələn, zəif retrieval, qeyri-dəqiq prompt və ya sualın qeyri-müəyyənliyi) sənədləşdirildi və onların yaranma səbəbləri analiz edildi.
+*   **5. Optimizasiya və Müqayisə (20 bal):** 
+    Müəyyən edilmiş uğursuzluq kateqoriyalarından ən azı birini aradan qaldırmaq üçün "few-shot" prompt optimallaşdırması həyata keçirildi. Dəyişiklikdən əvvəlki və sonrakı vəziyyətlərin performansı müqayisə edildi.
+*   **6. Yekun Hesabat (5 bal):** 
+    Tətbiq edilən bütün qiymətləndirmə metodologiyasını, çıxarılan dərsləri və əldə olunan optimallaşdırma nəticələrini xülasələyən yazılı hesabat sənədləşdirildi.
+
 ---
 
 ## Quraşdırma və Çalışdırma Təlimatı
